@@ -126,8 +126,5 @@
     "vite-tsconfig-paths": "^6.0.0",
     "vitest": "^3.0.0"
   },
-  "volta": {
-    "node": "24.13.0"
-  },
   "overrides": {}
 }
